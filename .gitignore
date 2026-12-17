@@ -1,0 +1,5 @@
+# 个人凭证，绝不提交
+client.json
+token.json
+pending.json
+*.token
